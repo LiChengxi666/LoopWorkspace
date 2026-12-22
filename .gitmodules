@@ -1,6 +1,7 @@
 [submodule "Loop"]
 	path = Loop
-	url = https://github.com/LoopKit/Loop.git
+	url = https://github.com/LiChengxi666/Loop.git
+	branch = feat/aiserver-sync
 [submodule "LoopKit"]
 	path = LoopKit
 	url = https://github.com/LoopKit/LoopKit.git
@@ -15,7 +16,8 @@
 	url = https://github.com/LoopKit/RileyLinkKit
 [submodule "NightscoutService"]
 	path = NightscoutService
-	url = https://github.com/LoopKit/NightscoutService.git
+	url = https://github.com/LiChengxi666/NightscoutService.git
+	branch = feat/aiserver-sync
 [submodule "Minizip"]
 	path = Minizip
 	url = https://github.com/LoopKit/Minizip.git
@@ -33,7 +35,8 @@
 	url = https://github.com/LoopKit/LogglyService.git
 [submodule "NightscoutRemoteCGM"]
 	path = NightscoutRemoteCGM
-	url = https://github.com/LoopKit/NightscoutRemoteCGM.git
+	url = https://github.com/LiChengxi666/NightscoutRemoteCGM.git
+	branch = feat/aiserver-sync
 [submodule "LoopSupport"]
 	path = LoopSupport
 	url = https://github.com/LoopKit/LoopSupport

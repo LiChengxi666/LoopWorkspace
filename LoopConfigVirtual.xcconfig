@@ -1,0 +1,9 @@
+// Loop Virtual variant — co-installable side-by-side with hardware Loop.
+// Includes MockPump + MockCGM simulators + 1-tap virtual setup + AI Server Relay.
+
+LOOP_DEVELOPMENT_TEAM = UL8G98GU73
+MAIN_APP_BUNDLE_IDENTIFIER = com.$(LOOP_DEVELOPMENT_TEAM).loopvirtual
+MAIN_APP_DISPLAY_NAME = Loop Virtual
+URL_SCHEME_NAME = loopvirtual
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) EXPERIMENTAL_FEATURES_ENABLED SIMULATORS_ENABLED ALLOW_ALGORITHM_EXPERIMENTS DEBUG_FEATURES_ENABLED LOOP_VIRTUAL_VARIANT

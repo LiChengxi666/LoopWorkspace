@@ -1,5 +1,7 @@
 ## Build
 DerivedData/
+.derived-hardware/
+.derived-virtual/
 
 ## Settings
 *.pbxuser

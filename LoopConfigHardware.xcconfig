@@ -1,0 +1,9 @@
+// Loop Hardware variant — co-installable side-by-side with Loop Virtual.
+// Real hardware pump & CGM support + AI Server Relay + APNs silent wakeup.
+
+LOOP_DEVELOPMENT_TEAM = UL8G98GU73
+MAIN_APP_BUNDLE_IDENTIFIER = com.$(LOOP_DEVELOPMENT_TEAM).loopkit
+MAIN_APP_DISPLAY_NAME = Loop
+URL_SCHEME_NAME = loop
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) EXPERIMENTAL_FEATURES_ENABLED ALLOW_ALGORITHM_EXPERIMENTS
